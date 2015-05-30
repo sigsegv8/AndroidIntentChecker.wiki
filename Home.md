@@ -6,3 +6,19 @@ An Intent provides a facility for performing late runtime binding between the co
 
 The AndroidIntentChecker will launch an intent for a specific test scenario such as opening a photo through file name. It will allow the user to know which application(s) are receiving the intent.
 
+Compilation
+------------------
+Use ant to compile the project. You must have the android sdk tools installed on your computer.
+
+Associate the project with target Android-17:
+
+```
+$ android update project -p . -t "android-17"
+```
+
+Build the apk:
+
+```
+$ ant clean debug
+```
+
